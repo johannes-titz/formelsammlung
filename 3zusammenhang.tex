@@ -34,18 +34,20 @@ Summe & $a+c$ & $b+d$ & $n$ \\
 
 $$Q = \frac{ad-bc}{ad+bc}$$
 
-\subsection*{Interrater-Reliabilität (Kappa)}
+\subsection*{Interrater-Reliabilität (Cohens Kappa)}
+
+Übereinstimmung zweier Beurteilender (Rater) über $k$ Kategorien; Kreuztabelle der Urteile mit den Häufigkeiten $f_{ij}$:
 
 \begin{align*}
-  p_o &= \frac{1}{n}\sum_{i=1}^k f_{ii}\\
-  p_e &= \sum_{i=1}^k p_{i\cdot}p_{\cdot i}
+  p_O &= \frac{1}{n}\sum_{i=1}^k f_{ii}\\
+  p_E &= \sum_{i=1}^k p_{i\cdot}p_{\cdot i}
   = \frac{1}{n^2}\sum_{i=1}^k f_{i\cdot}f_{\cdot i}\\
-  \kappa &= \frac{p_o - p_e}{1 - p_e}
+  \kappa &= \frac{p_O - p_E}{1 - p_E}
 \end{align*}
 
 \begin{tabular}{rl}
-  $p_o$:&beobachtete Übereinstimmung\\
-  $p_e$:&erwartete Übereinstimmung unter Zufall\\
+  $p_O$:&beobachtete Übereinstimmung\\
+  $p_E$:&erwartete Übereinstimmung unter Zufall\\
   $p_{i\cdot}$:&die Randwahrscheinlichkeit der Zeile $i$\\
   $p_{\cdot i}$:&die Randwahrscheinlichkeit der Spalte $i$\\
   $k$:&die Anzahl der Kategorien
