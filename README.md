@@ -19,6 +19,16 @@ Fassungen zusätzlich als Build-Artefakte bereit.
 
 Das Hauptdokument ist `main.tex`. Die einzelnen Themenbereiche liegen in separaten `.tex`-Dateien und werden eingebunden. Die Literaturdaten stehen in `main_biber.bib`.
 
+## Schreibweise
+
+Wie in der Vorlesung tragen Kennwerte große Variablenindizes, zum Beispiel
+`r_{XY}`, `s_{XY}`, `s_X` und `s_Y`. Einzelne beobachtete Werte (`x_i`, `y_i`),
+Mittelwerte und vorhergesagte Einzelwerte bleiben klein. Für z-Werte wird die
+Variable ebenfalls groß und der Personenindex klein geschrieben (`z_{Xi}`).
+`r_{XY}` beschreibt die Daten; als Schätzer der Populationskorrelation wird
+derselbe Wert mit `\hat{\rho}_{XY}` bezeichnet. Die Normierung mit `n` oder
+`n-1` muss in Kovarianz und beiden Varianzen übereinstimmen und kürzt sich.
+
 ## Autor:innen und Mitwirkende
 
 Die erste Version wurde von Johannes Titz, Nils Heimhuber und Feline Baumgärtel erstellt.

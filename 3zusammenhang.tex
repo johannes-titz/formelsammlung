@@ -4,15 +4,16 @@
 
 \begin{multicols}{2}
 \subsection*{Kovarianz}
-$$s_{x, y}=\frac{1}{n}\sum\limits_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})$$
+$$s_{XY}=\frac{1}{n}\sum\limits_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})$$
 
 \subsection*{Korrelation}
 Pearson-Korrelationskoeffizient \\
 (Produkt-Moment-Korrelation)
-$$r_{x, y}=\frac{s_{x, y}}{s_xs_y}= \frac{1}{n}\sum\limits_{i=1}^{n}{z_{x_i}\cdot z_{y_i}}$$
+$$r_{XY}=\frac{s_{XY}}{s_Xs_Y}= \frac{1}{n}\sum\limits_{i=1}^{n}{z_{Xi}\cdot z_{Yi}}$$
+Als Schätzer der Populationskorrelation wird derselbe Koeffizient mit $\hat{\rho}_{XY}$ bezeichnet: $\hat{\rho}_{XY}=r_{XY}$. Werden Kovarianz und beide Varianzen einheitlich mit $n-1$ statt $n$ normiert, kürzt sich der gemeinsame Faktor im Quotienten.
 
 \subsection*{Partialkorrelation}
-$$r_{x, y.z}=\frac{r_{x, y}- r_{x, z}\cdot r_{y, z}}{\sqrt{1-r_{x, z}^{2}}\cdot\sqrt{1-r_{y, z}^{2}}}$$
+$$r_{XY\cdot Z}=\frac{r_{XY}- r_{XZ}\cdot r_{YZ}}{\sqrt{1-r_{XZ}^{2}}\cdot\sqrt{1-r_{YZ}^{2}}}$$
 
 \subsection*{Phi-Koeffizient (für dichotome Variablen)}
 $$\varphi=\frac{a\cdot d-b\cdot c}{\sqrt{(a+b)(c+d)(a+c)(b+d)}}$$
@@ -20,7 +21,7 @@ $$\varphi=\frac{a\cdot d-b\cdot c}{\sqrt{(a+b)(c+d)(a+c)(b+d)}}$$
 \begin{center}
 \begin{tabular}{@{} l c c c @{}}
 \toprule
-Merkmal $x$ / Merkmal $y$ & 0 & 1 & Summe \\
+Merkmal $X$ / Merkmal $Y$ & 0 & 1 & Summe \\
 \midrule
 0     & a & b & $a+b$ \\
 1     & c & d & $c+d$ \\
